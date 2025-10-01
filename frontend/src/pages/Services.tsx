@@ -7,36 +7,41 @@ interface Service {
 
 const services: Service[] = [
   {
-    title: 'Анализ и оценка дела',
+    title: 'Case Analysis & Assessment',
     description:
-      'Мы изучаем вашу ситуацию, оцениваем перспективы возврата средств и формируем стратегию защиты.',
+     ' Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque illum optio praesentium temporibus, enim accusantium architecto, tempora alias repellendus excepturi molestias ullam delectus, fugit quidem provident perspiciatis consectetur non reiciendis.',
   },
-  {
-    title: 'Переговоры с биржами',
+   {
+    title: 'Case Analysis & Assessment',
     description:
-      'Ведём переговоры с криптовалютными платформами и брокерами для досудебного урегулирования спора.',
+     ' Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque illum optio praesentium temporibus, enim accusantium architecto, tempora alias repellendus excepturi molestias ullam delectus, fugit quidem provident perspiciatis consectetur non reiciendis.',
   },
-  {
-    title: 'Сбор доказательств',
+   {
+    title: 'Case Analysis & Assessment',
     description:
-      'Проводим технический и юридический анализ транзакций, собираем информацию для обоснования претензий.',
+     ' Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque illum optio praesentium temporibus, enim accusantium architecto, tempora alias repellendus excepturi molestias ullam delectus, fugit quidem provident perspiciatis consectetur non reiciendis.',
   },
-  {
-    title: 'Юридическое сопровождение',
+   {
+    title: 'Case Analysis & Assessment',
     description:
-      'Представляем ваши интересы в судах и правоохранительных органах в различных юрисдикциях.',
+     ' Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque illum optio praesentium temporibus, enim accusantium architecto, tempora alias repellendus excepturi molestias ullam delectus, fugit quidem provident perspiciatis consectetur non reiciendis.',
   },
-  {
-    title: 'Консультации и поддержка',
+   {
+    title: 'Case Analysis & Assessment',
     description:
-      'Предоставляем консультации по безопасности, помогаем предотвращать мошенничество и защищать ваши активы.',
+     ' Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque illum optio praesentium temporibus, enim accusantium architecto, tempora alias repellendus excepturi molestias ullam delectus, fugit quidem provident perspiciatis consectetur non reiciendis.',
   },
+   {
+    title: 'Case Analysis & Assessment',
+    description:
+     ' Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque illum optio praesentium temporibus, enim accusantium architecto, tempora alias repellendus excepturi molestias ullam delectus, fugit quidem provident perspiciatis consectetur non reiciendis.',
+  }
 ];
 
 const Services: React.FC = () => {
   return (
     <div className="container mx-auto py-16 px-4 text-foreground">
-      <h1 className="text-3xl font-semibold mb-6 text-primary">Наши услуги</h1>
+      <h1 className="text-3xl font-semibold mb-6 text-primary font-display">Our Services</h1>
       <div className="grid md:grid-cols-2 gap-8">
         {services.map((service) => (
           <div

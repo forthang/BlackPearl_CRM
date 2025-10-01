@@ -6,6 +6,7 @@ import Team from './pages/Team';
 import Services from './pages/Services';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import Testimonials from './pages/Testimonials';
 
 const App: React.FC = () => {
   return (
@@ -17,6 +18,7 @@ const App: React.FC = () => {
           <Route path="/about" element={<About />} />
           <Route path="/team" element={<Team />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/testimonials" element={<Testimonials />} />
         </Routes>
       </main>
       <Footer />

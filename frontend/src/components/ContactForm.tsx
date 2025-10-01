@@ -32,15 +32,15 @@ const ContactForm: React.FC = () => {
   const validate = (): boolean => {
     // basic client‑side validation
     if (!data.full_name.trim()) {
-      setError('Пожалуйста, укажите ваше имя');
+      setError('Please enter your name');
       return false;
     }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)) {
-      setError('Некорректный email');
+      setError('Invalid email');
       return false;
     }
     if (data.amount_lost && isNaN(Number(data.amount_lost))) {
-      setError('Сумма должна быть числом');
+      setError('Amount must be a number');
       return false;
     }
     setError(null);
@@ -71,15 +71,15 @@ const ContactForm: React.FC = () => {
       );
       if (!response.ok) {
         const err = await response.json();
-        throw new Error(err.detail || 'Ошибка сервера');
+        throw new Error(err.detail || 'Server error');
       }
-      setSuccess('Заявка успешно отправлена! Мы свяжемся с вами скоро.');
+      setSuccess('Your request has been sent successfully! We will contact you soon.');
       setData(initialData);
     } catch (err: unknown) {
       if (err instanceof Error) {
         setError(err.message);
       } else {
-        setError('Произошла неизвестная ошибка');
+        setError('An unknown error occurred');
       }
     } finally {
       setSubmitting(false);
@@ -89,14 +89,14 @@ const ContactForm: React.FC = () => {
   return (
     <section id="contact" className="py-16 bg-background text-foreground">
       <div className="container mx-auto max-w-2xl">
-        <h2 className="text-2xl font-semibold mb-6 text-primary text-center">
-          Оставить заявку
+      <h2 className="text-2xl font-semibold mb-6 text-primary text-center">
+          Leave a Request
         </h2>
         <form onSubmit={handleSubmit} className="grid grid-cols-1 gap-4">
           <input
             type="text"
             name="full_name"
-            placeholder="Ваше имя *"
+            placeholder="Your name *"
             value={data.full_name}
             onChange={handleChange}
             className="p-3 bg-gray-800 border border-gray-700 rounded-md focus:border-primary focus:outline-none"
@@ -114,7 +114,7 @@ const ContactForm: React.FC = () => {
           <input
             type="text"
             name="phone"
-            placeholder="Телефон"
+            placeholder="Phone"
             value={data.phone}
             onChange={handleChange}
             className="p-3 bg-gray-800 border border-gray-700 rounded-md focus:border-primary focus:outline-none"
@@ -122,7 +122,7 @@ const ContactForm: React.FC = () => {
           <input
             type="text"
             name="country"
-            placeholder="Страна"
+            placeholder="Country"
             value={data.country}
             onChange={handleChange}
             className="p-3 bg-gray-800 border border-gray-700 rounded-md focus:border-primary focus:outline-none"
@@ -130,7 +130,7 @@ const ContactForm: React.FC = () => {
           <input
             type="number"
             name="amount_lost"
-            placeholder="Сумма потерянных средств (в USD)"
+            placeholder="Amount lost (USD)"
             value={data.amount_lost}
             onChange={handleChange}
             className="p-3 bg-gray-800 border border-gray-700 rounded-md focus:border-primary focus:outline-none"
@@ -139,7 +139,7 @@ const ContactForm: React.FC = () => {
           />
           <textarea
             name="description"
-            placeholder="Опишите ситуацию"
+            placeholder="Describe your situation"
             value={data.description}
             onChange={handleChange}
             className="p-3 bg-gray-800 border border-gray-700 rounded-md focus:border-primary focus:outline-none h-32 resize-y"
@@ -159,7 +159,7 @@ const ContactForm: React.FC = () => {
             disabled={submitting}
             className="bg-primary hover:bg-primary-dark text-background py-3 px-4 rounded-md transition-colors disabled:opacity-50"
           >
-            {submitting ? 'Отправка...' : 'Отправить'}
+            {submitting ? 'Sending…' : 'Submit'}
           </button>
         </form>
       </div>

@@ -19,3 +19,34 @@
   background-size: cover;
   background-position: center;
 }
+
+/* Animation for swaying effect of the scales */
+@keyframes sway {
+  0%, 100% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+.sway {
+  animation: sway 3s ease-in-out infinite;
+}
+
+/* Animation for subtle moving background */
+@keyframes moveBg {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 50% 0%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+.move-bg {
+  animation: moveBg 20s linear infinite;
+}

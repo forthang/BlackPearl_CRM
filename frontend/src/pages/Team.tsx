@@ -12,32 +12,32 @@ interface Member {
 
 const members: Member[] = [
   {
-    name: 'Алексей Смирнов',
-    role: 'Юрист по финансовому праву',
+    name: 'Alexey Smirnov',
+    role: 'Financial Law Attorney',
     description:
-      'Более 10 лет помогает клиентам в вопросах возврата средств и решения споров с финансовыми организациями.',
+      'For over 10 years Alexey has been helping clients recover funds and resolve disputes with financial institutions.',
     photo: team1,
   },
-  {
-    name: 'Екатерина Иванова',
-    role: 'Специалист по кибербезопасности',
+   {
+    name: 'Alexey Smirnov',
+    role: 'Financial Law Attorney',
     description:
-      'Отвечает за техническую сторону расследований, включая анализ транзакций и взаимодействие с биржами.',
-    photo: team2,
+      'For over 10 years Alexey has been helping clients recover funds and resolve disputes with financial institutions.',
+    photo: team1,
   },
-  {
-    name: 'Михаил Кузнецов',
-    role: 'Юрист по международному праву',
+    {
+    name: 'Alexey Smirnov',
+    role: 'Financial Law Attorney',
     description:
-      'Консультирует по вопросам юрисдикции и законодательства разных стран, помогает строить стратегию возврата.',
-    photo: team3,
-  },
+      'For over 10 years Alexey has been helping clients recover funds and resolve disputes with financial institutions.',
+    photo: team1,
+  }
 ];
 
 const Team: React.FC = () => {
   return (
     <div className="container mx-auto py-16 px-4 text-foreground">
-      <h1 className="text-3xl font-semibold mb-6 text-primary">Наша команда</h1>
+      <h1 className="text-3xl font-semibold mb-6 text-primary font-display">Our Team</h1>
       <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
         {members.map((member) => (
           <div

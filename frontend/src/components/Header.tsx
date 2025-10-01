@@ -5,10 +5,10 @@ const Header: React.FC = () => {
   return (
     <header className="bg-background text-foreground shadow-md sticky top-0 z-50">
       <div className="container mx-auto flex items-center justify-between p-4">
-        <Link to="/" className="text-xl font-bold text-primary">
-          Crypto Recovery
+        <Link to="/" className="text-2xl font-extrabold font-display text-primary">
+          Crypto Justice
         </Link>
-        <nav className="space-x-6">
+        <nav className="space-x-6 uppercase text-sm font-medium tracking-wide">
           <NavLink
             to="/"
             end
@@ -16,7 +16,7 @@ const Header: React.FC = () => {
               `hover:text-primary transition-colors ${isActive ? 'text-primary' : ''}`
             }
           >
-            Главная
+            Home
           </NavLink>
           <NavLink
             to="/about"
@@ -24,7 +24,7 @@ const Header: React.FC = () => {
               `hover:text-primary transition-colors ${isActive ? 'text-primary' : ''}`
             }
           >
-            О нас
+            About
           </NavLink>
           <NavLink
             to="/team"
@@ -32,7 +32,7 @@ const Header: React.FC = () => {
               `hover:text-primary transition-colors ${isActive ? 'text-primary' : ''}`
             }
           >
-            Команда
+            Team
           </NavLink>
           <NavLink
             to="/services"
@@ -40,7 +40,15 @@ const Header: React.FC = () => {
               `hover:text-primary transition-colors ${isActive ? 'text-primary' : ''}`
             }
           >
-            Услуги
+            Services
+          </NavLink>
+          <NavLink
+            to="/testimonials"
+            className={({ isActive }) =>
+              `hover:text-primary transition-colors ${isActive ? 'text-primary' : ''}`
+            }
+          >
+            Testimonials
           </NavLink>
         </nav>
       </div>

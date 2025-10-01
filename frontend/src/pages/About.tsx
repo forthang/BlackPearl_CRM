@@ -3,26 +3,15 @@ import React from 'react';
 const About: React.FC = () => {
   return (
     <div className="container mx-auto py-16 px-4 max-w-4xl text-foreground">
-      <h1 className="text-3xl font-semibold mb-4 text-primary">О нас</h1>
+      <h1 className="text-3xl font-semibold mb-4 text-primary font-display">About Us</h1>
       <p className="mb-4">
-        Наша юридическая команда специализируется на оказании помощи
-        жертвам мошенничества на криптовалютных платформах. Мы объединяем опыт
-        специалистов по финансовому праву, информационной безопасности и
-        международному законодательству, чтобы эффективно защищать интересы
-        клиентов и возвращать утраченные средства.
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi odit repellat iure est nostrum odio fugit neque quaerat reiciendis mollitia, nisi dignissimos dolorum quam magni eum, cumque laboriosam dolor dolores!
       </p>
       <p className="mb-4">
-        Мы работаем на рынке более десяти лет, имеем более 350 выигранных дел
-        и сотни довольных клиентов по всему миру. Наш подход включает тщательный
-        анализ ситуации, сбор доказательств, взаимодействие с биржами и
-        правоохранительными органами, а также досудебное и судебное
-        сопровождение.
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi odit repellat iure est nostrum odio fugit neque quaerat reiciendis mollitia, nisi dignissimos dolorum quam magni eum, cumque laboriosam dolor dolores!
       </p>
-      <p>
-        Наша миссия — обеспечить справедливость и вернуть средства тем,
-        кто стал жертвой недобросовестных брокеров, хакерских атак и иных
-        мошеннических схем. Мы придерживаемся принципов конфиденциальности,
-        прозрачности и соблюдения законодательства различных стран.
+      <p className="mb-4">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi odit repellat iure est nostrum odio fugit neque quaerat reiciendis mollitia, nisi dignissimos dolorum quam magni eum, cumque laboriosam dolor dolores!
       </p>
     </div>
   );
